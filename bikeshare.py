@@ -1,5 +1,6 @@
 #refactoring update 1: improve code readability
-#refactoring update 2: organize code 
+#refactoring update 2: clean file 
+#refactoring update 3: organize code 
 
 import time
 import pandas as pd
