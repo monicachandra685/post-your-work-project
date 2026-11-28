@@ -20,6 +20,10 @@ Run: python bikeshare.py
 
 Follow prompts to view bikeshare stats.
 
+Troubleshooting:
+
+Verify the Python and Pandas are installed.
+
 Data Created: November 2026
 
 Author: Monica Chandra
