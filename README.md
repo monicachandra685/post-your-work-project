@@ -27,3 +27,8 @@ Verify the Python and Pandas are installed.
 Data Created: November 2026
 
 Author: Monica Chandra
+
+Future Improvements:
+
+- Add/improve data visualizations
+- Add more cities 
